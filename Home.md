@@ -30,4 +30,4 @@ repo sync
 
 # Steps to start an build
 ***
-recoverydevice="chiron"n && . build/envsetup.sh && breakfast $recoverydevice && lunch lineage_$recoverydevice-eng && croot && make -j8 recoveryimage && mv $OUT/recovery.img $OUT/twrp-3.2.1-0-$recoverydevice-raupe-$(date +%Y%m%d-%H%M)-LOS.img
+recoverydevice="chiron" && . build/envsetup.sh && breakfast $recoverydevice && lunch lineage_$recoverydevice-eng && croot && make -j8 recoveryimage && mv $OUT/recovery.img $OUT/twrp-3.2.1-0-$recoverydevice-raupe-$(date +%Y%m%d-%H%M)-LOS.img
