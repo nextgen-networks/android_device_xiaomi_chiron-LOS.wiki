@@ -26,7 +26,7 @@
 
 # Steps to init an build environment
 ***
-repo init -u git://github.com/LineageOS/android.git -b lineage-15.1
+repo init -u git://github.com/LineageOS/android.git -b lineage-15.1  
 repo sync
 
 # Steps to start an build
