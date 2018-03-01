@@ -21,8 +21,7 @@
     `<project name="nextgen-networks/android_device_xiaomi_chiron-LOS" path="device/xiaomi/chiron" remote="github" revision="los-15.1-twrp" />`  
     `<project name="LineageOS-chiron/android_vendor_xiaomi_chiron" path="vendor/xiaomi/chiron" remote="github" revision="los-15.1-verevka" />`  
     `<project name="LineageOS-chiron/android_kernel_xiaomi_msm8998" path="kernel/xiaomi/msm8998" remote="github" revision="chiron-oreo-8.1" />`  
-    `<project name="LineageOS/android_packages_resources_devicesettings" path="packages/resources/devicesettings" remote="github" />`  
-    `<project name="LineageOS/android_hardware_lineage_livedisplay" path="packages/lineage/livedisplay" remote="github" />`  
+    `<project name="LineageOS/android_packages_resources_devicesettings" path="packages/resources/devicesettings" remote="github" />`    
     `</manifest>`  
 
 # Steps to init an build environment
