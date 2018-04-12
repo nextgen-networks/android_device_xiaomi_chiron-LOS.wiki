@@ -11,7 +11,7 @@
     `<project name="LineageOS/android_device_qcom_common" path="device/qcom/common" remote="github" revision="staging/lineage-15.1" />`  
     `<project name="PureFusionOS/android_external_busybox" path="external/busybox" remote="github" revision="pf-o-mr1" />`  
     `<remove-project name="LineageOS/android_bootable_recovery" />`  
-    `<project name="nextgen-networks/android_bootable_recovery" path="bootable/recovery" remote="github" revision="android-8.1_v6-testing" />`  
+    `<project name="nextgen-networks/android_bootable_recovery" path="bootable/recovery" remote="github" revision="android-8.1" />`  
     `</manifest>`  
 
 * _content of_ roomservice_chiron.xml
